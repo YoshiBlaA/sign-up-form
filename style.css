@@ -33,6 +33,10 @@ img.banner{
     height: 100vh;
 }
 
+.logo-text{
+    font-family: var(--styled-font);
+}
+
 .logo-container{
     position: absolute;
     top:20%;
