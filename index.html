@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign up form</title>
+</head>
+<body>
+
+    <div id="container">
+
+        <div class="container left">
+
+            <!-- BANNER -->
+            <img class="banner" src="images/bannerAkira.jpg" alt="Akira banner">
+
+            <!-- LOGO -->
+            <div class="logo-container">
+                <img class="logo-img" src="images/odin-lined.png" alt="Odin logo">
+                <p class="logo-text">ODIN</p>
+            </div>
+
+            <!-- THANKS TO -->
+            <p class="thanks-to-text">
+                Foto de 
+                <a href="https://unsplash.com/es/@akira_b?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">
+                    Akira
+                </a> 
+                en 
+                <a href="https://unsplash.com/es/fotos/pequena-tienda-con-arquitectura-tradicional-japonesa-y-aire-acondicionado-Ais5yzfb6SE?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">
+                    Unsplash
+                </a>
+            </p>
+
+        </div>
+
+        <div class="container right">
+
+            <div class="sign-up-info">
+                <p>This is not a real online service! You know  you need something like this in your life
+                    to help you realize your deepest dreams.
+                </p>
+                
+                <p>Sign up <em>now</em> to get started</p>
+
+                <p>You <em>know</em> you want to</p>
+            </div>
+
+            <form class="sign-up-form" action="#" method="post">
+
+                <div class="sign-up-form fields">
+                    <label class="lets-do-this-label">Let's do this!</label>
+
+                    <div class="subfield">
+                        <div class="firstName">
+                            <label for="firstName">FIRST NAME</label>
+                            <input type="text" id="firstName" name="firstName" required>
+                        </div>
+                        
+                        <div class="lastName">
+                            <label for="lastName">LAST NAME</label>
+                            <input type="text" id="lastName" name="lastName" required>
+                        </div>
+                    </div>
+
+                    <div class="subfield">
+                        <div class="email">
+                            <label for="email">EMAIL</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+
+                        <div class="phoneNumber">
+                            <label for="phoneNumber">PHONE NUMBER</label>
+                            <input type="tel" id="phoneNumber" name="phoneNumber" required>
+                        </div>
+                    </div>
+
+                    <div class="subfield">
+                        <div class="password">
+                            <label for="password">PASSWORD</label>
+                            <input type="password" id="password" name="password" required>
+                        </div>
+
+                        <div class="confirmPassword">
+                            <label for="confirmPassword">CONFIRM PASSWORD</label>
+                            <input type="password" id="confirmPassword" name="confirmPassword" required>
+                        </div>
+                    </div>
+
+                </div>
+
+                <button type="submit">Create Account</button>
+
+                <p class="alr-have-acc-label">Already have an account? <a class="login-link" href="#">Log in</a></p>
+            </form>
+        </div>
+    </div>
+    
+</body>
+</html>
