@@ -27,6 +27,7 @@
 .container.left{
     position: relative;
     height: 100vh;
+    
 }
 
 img.banner{
@@ -41,17 +42,22 @@ img.banner{
     position: absolute;
     top:20%;
 
+    /* width: 100%; */
+    right: 0;
+    left: 0;
+
     display: flex;
+    flex-wrap: wrap;
     justify-content: center;
     align-items: center;
 
     background-color: rgba(0, 0, 0, 70%);
-    width: 100%;
     padding: 0.8rem 0;
 
     color: white;
     font-family: var(--styled-font);
-    font-size: 4rem;
+    /* font-size: 4rem; */
+    font-size: clamp(1.5rem, 5vw, 4rem);
 }
 
 .thanks-to-text{
@@ -70,14 +76,16 @@ img.banner{
 }
 
 .logo-img{
-    width: 6rem;
+    /* width: 6rem; */
+    width: clamp(3rem, 5vw, 6rem);
 }
 
 /* Right container */
 
 .container.right{
     background-color: var(--background-color-light-gray);
-    padding: 7rem 14rem 0 4rem;    
+    padding: 7rem 14rem 0 4rem;  
+    width: 100vw;  
 }
 
 .sign-up-info{
