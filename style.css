@@ -105,8 +105,11 @@ img.banner{
 .sign-up-form.fields{
     background-color: white;
 
-    margin-left: -4rem;   /* cancela el padding-left del contenedor */
-    margin-right: -14rem; /* cancela el padding-right del contenedor */
+    /* cancela el padding-left del contenedor */
+    margin-left: -4rem;   
+
+    /* cancela el padding-right del contenedor */
+    margin-right: -14rem; 
 
     padding: 1.5rem 0 2rem 4rem; /* el padding-left interno mantiene el texto alineado */
 }
